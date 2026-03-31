@@ -1,0 +1,172 @@
+{"label": "SKILL", "pattern": [{"LOWER": "python"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "java"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "javascript"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "typescript"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "c++"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "c#"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "c"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "r"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "go"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "rust"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "kotlin"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "swift"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "php"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "ruby"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "scala"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "matlab"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "bash"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "perl"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "dart"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "elixir"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "haskell"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "lua"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "groovy"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "html"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "css"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "react"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "angular"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "vue"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "bootstrap"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "tailwind"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "jquery"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "sass"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "webpack"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "next.js"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "nuxt.js"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "gatsby"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "django"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "flask"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "fastapi"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "spring"}, {"LOWER": "boot"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "node.js"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "express"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "rest"}, {"LOWER": "api"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "graphql"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "grpc"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "asp.net"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "laravel"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "rails"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "machine"}, {"LOWER": "learning"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "deep"}, {"LOWER": "learning"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "nlp"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "natural"}, {"LOWER": "language"}, {"LOWER": "processing"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "computer"}, {"LOWER": "vision"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "reinforcement"}, {"LOWER": "learning"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "transfer"}, {"LOWER": "learning"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "pandas"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "numpy"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "scikit-learn"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "tensorflow"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "pytorch"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "keras"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "matplotlib"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "seaborn"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "opencv"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "transformers"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "huggingface"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "data"}, {"LOWER": "analysis"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "data"}, {"LOWER": "science"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "statistics"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "tableau"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "power"}, {"LOWER": "bi"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "feature"}, {"LOWER": "engineering"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "model"}, {"LOWER": "deployment"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "time"}, {"LOWER": "series"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "xgboost"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "lightgbm"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "random"}, {"LOWER": "forest"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "neural"}, {"LOWER": "network"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "bert"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "gpt"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "ai"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "artificial"}, {"LOWER": "intelligence"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "chatbot"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "sql"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "mysql"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "postgresql"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "sqlite"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "mongodb"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "redis"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "firebase"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "oracle"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "cassandra"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "elasticsearch"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "dynamodb"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "neo4j"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "supabase"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "aws"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "azure"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "gcp"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "docker"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "kubernetes"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "terraform"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "ansible"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "jenkins"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "ci/cd"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "linux"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "bash"}, {"LOWER": "scripting"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "git"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "github"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "gitlab"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "bitbucket"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "nginx"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "apache"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "hadoop"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "spark"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "jupyter"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "vscode"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "postman"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "streamlit"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "excel"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "jira"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "confluence"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "figma"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "notion"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "slack"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "canva"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "adobe"}, {"LOWER": "xd"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "sketch"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "invision"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "zeplin"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "miro"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "ui/ux"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "wireframing"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "prototyping"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "user"}, {"LOWER": "research"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "visual"}, {"LOWER": "design"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "responsive"}, {"LOWER": "design"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "color"}, {"LOWER": "theory"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "typography"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "interaction"}, {"LOWER": "design"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "usability"}, {"LOWER": "testing"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "design"}, {"LOWER": "thinking"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "user"}, {"LOWER": "centered"}, {"LOWER": "design"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "information"}, {"LOWER": "architecture"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "user"}, {"LOWER": "flows"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "mockup"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "accessibility"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "ux"}, {"LOWER": "writing"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "motion"}, {"LOWER": "design"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "design"}, {"LOWER": "systems"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "product"}, {"LOWER": "design"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "interface"}, {"LOWER": "design"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "mobile"}, {"LOWER": "design"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "web"}, {"LOWER": "design"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "ux"}, {"LOWER": "design"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "ui"}, {"LOWER": "design"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "problem"}, {"LOWER": "solving"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "communication"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "teamwork"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "time"}, {"LOWER": "management"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "leadership"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "collaboration"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "critical"}, {"LOWER": "thinking"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "agile"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "scrum"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "analytical"}, {"LOWER": "thinking"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "research"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "presentation"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "mentoring"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "creativity"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "adaptability"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "attention"}, {"LOWER": "to"}, {"LOWER": "detail"}]}
